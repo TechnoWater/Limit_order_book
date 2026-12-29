@@ -212,9 +212,9 @@ class MatchingEngine:
             ]
             return matching[-limit:]
 
-    # ------------------------------------------------------------------
+  
     # Internals
-    # ------------------------------------------------------------------
+   
     def _next_trade_id(self) -> str:
         self._trade_seq += 1
         return f"T{self._trade_seq:08d}"

@@ -1,4 +1,4 @@
-"""A small limit order book and matching engine written in pure Python."""
+
 
 from .book import OrderBook, PriceLevel
 from .engine import MatchingEngine

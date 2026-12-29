@@ -1,4 +1,4 @@
-"""Allow running the package with ``python -m lob``."""
+
 
 from .cli import main
 
